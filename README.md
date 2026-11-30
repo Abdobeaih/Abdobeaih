@@ -99,6 +99,7 @@ Full-stack developer from Egypt, building production web apps with the MERN stac
   </tr>
   <tr>
     <td width="50%">
+      <a href="https://fatoorty-app.vercel.app"><img width="100%" src="https://raw.githubusercontent.com/Abdobeaih/Abdobeaih/main/assets/fatoorty.jpg" alt="Fatoorty"/></a>
       <b>Fatoorty (فاتورتي)</b> - e-invoicing SaaS for Egypt (ETA): invoices, accounts and plans, retries, owner page. Early-stage demo<br/>
       <a href="https://fatoorty-app.vercel.app">Live</a>
     </td>
