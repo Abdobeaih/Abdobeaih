@@ -97,6 +97,13 @@ Full-stack developer from Egypt, building production web apps with the MERN stac
       <a href="https://abdelrahman-beaih-portfolio.vercel.app">Live</a> · <a href="https://github.com/Abdobeaih/Abdelrahman-Beaih-Portfolio">Code</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <b>Fatoorty (فاتورتي)</b> - e-invoicing SaaS for Egypt (ETA): invoices, accounts and plans, retries, owner page. Early-stage demo<br/>
+      <a href="https://fatoorty-app.vercel.app">Live</a>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
 </div>
 
