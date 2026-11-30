@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=5CCB7A&center=true&vCenter=true&width=520&lines=Full-Stack+MERN+Developer;React+%C2%B7+Next.js+%C2%B7+NestJS;Bilingual+EN%2FAR+%2B+RTL+interfaces;Shipping+production+SaaS+at+SpaceTech)](https://github.com/Abdobeaih)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abdelrahman--beaih--portfolio.vercel.app-5CCB7A?logo=vercel&logoColor=white)](https://abdelrahman-beaih-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdelrahman--beaih.pages.dev-5CCB7A?logo=vercel&logoColor=white)](https://abdelrahman-beaih.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fabdelrahman--beaih-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-beaih)
 [![Email](https://img.shields.io/badge/Email-abdobeaih43%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:abdobeaih43@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/201142628174)
@@ -57,7 +57,7 @@ Full-stack developer from Egypt, building production web apps with the MERN stac
 <table>
   <tr>
     <td width="50%">
-      <a href="https://www.nawyorders.com/en"><img width="100%" src="https://abdelrahman-beaih-portfolio.vercel.app/nawy-orders.jpg" alt="Nawy Orders"/></a>
+      <a href="https://www.nawyorders.com/en"><img width="100%" src="https://abdelrahman-beaih.pages.dev/nawy-orders.jpg" alt="Nawy Orders"/></a>
       <b>Nawy Orders</b> — production SaaS ordering platform (team work at SpaceTech)<br/>
       <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code><br/>
       <a href="https://www.nawyorders.com/en">Live</a>
@@ -71,13 +71,13 @@ Full-stack developer from Egypt, building production web apps with the MERN stac
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://frontend-project-ed-xrvo.vercel.app"><img width="100%" src="https://abdelrahman-beaih-portfolio.vercel.app/mustakileen-freelancer360.jpg" alt="Mustakileen"/></a>
+      <a href="https://frontend-project-ed-xrvo.vercel.app"><img width="100%" src="https://abdelrahman-beaih.pages.dev/mustakileen-freelancer360.jpg" alt="Mustakileen"/></a>
       <b>Mustakileen</b> — bilingual freelance-services platform, shipped for a client<br/>
       <code>React</code> <code>Express</code> <code>MongoDB</code> <code>Zustand</code><br/>
       <a href="https://frontend-project-ed-xrvo.vercel.app">Live</a> · <a href="https://github.com/Abdobeaih/mustakileen">Code</a>
     </td>
     <td width="50%">
-      <a href="https://karam-el-sham-restaurant-sigma.vercel.app"><img width="100%" src="https://abdelrahman-beaih-portfolio.vercel.app/karam-el-sham.jpg" alt="Karam El Sham"/></a>
+      <a href="https://karam-el-sham-restaurant-sigma.vercel.app"><img width="100%" src="https://abdelrahman-beaih.pages.dev/karam-el-sham.jpg" alt="Karam El Sham"/></a>
       <b>Karam El Sham</b> — restaurant app: dynamic menu, cart, search and filters<br/>
       <code>React 19</code> <code>Redux Toolkit</code> <code>Tailwind</code><br/>
       <a href="https://karam-el-sham-restaurant-sigma.vercel.app">Live</a> · <a href="https://github.com/Abdobeaih/karam-el-sham">Code</a>
@@ -91,10 +91,10 @@ Full-stack developer from Egypt, building production web apps with the MERN stac
       <a href="https://todo-list-react-2jmz.vercel.app">Live</a> · <a href="https://github.com/Abdobeaih/TodoListReact">Code</a>
     </td>
     <td width="50%">
-      <a href="https://abdelrahman-beaih-portfolio.vercel.app"><img width="100%" src="https://raw.githubusercontent.com/Abdobeaih/Abdobeaih/main/assets/portfolio.svg" alt="Portfolio"/></a>
+      <a href="https://abdelrahman-beaih.pages.dev"><img width="100%" src="https://raw.githubusercontent.com/Abdobeaih/Abdobeaih/main/assets/portfolio.svg" alt="Portfolio"/></a>
       <b>My portfolio</b> — interactive 8-station journey-map portfolio, EN/AR<br/>
       <code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Vite</code><br/>
-      <a href="https://abdelrahman-beaih-portfolio.vercel.app">Live</a> · <a href="https://github.com/Abdobeaih/Abdelrahman-Beaih-Portfolio">Code</a>
+      <a href="https://abdelrahman-beaih.pages.dev">Live</a> · <a href="https://github.com/Abdobeaih/Abdelrahman-Beaih-Portfolio">Code</a>
     </td>
   </tr>
   <tr>
